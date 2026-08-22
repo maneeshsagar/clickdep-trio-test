@@ -1,0 +1,11 @@
+services:
+  web:
+    build: ./frontend
+    expose: ["3000"]
+    x-clickdep-role: frontend
+  api:
+    build: ./backend
+    expose: ["8080"]
+    x-clickdep-role: backend
+  db:
+    image: postgres:16
